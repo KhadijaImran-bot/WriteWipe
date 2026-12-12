@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WriteWipe | My Notes</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Italianno&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="navbar">
+    <a class="logo" href="index.html">WriteWipe</a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a class="active" href="notes.html">My Notes</a>
+        <a href="about.html">About</a>
+        <a href="features.html">Features</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <button class="theme-btn" id="themeBtn">☾</button>
+</header>
+
+<main class="page-container">
+    <section class="page-heading">
+        <p class="eyebrow">YOUR PERSONAL SPACE</p>
+        <h1>My Little Notebook</h1>
+        <p>Take a moment. Breathe. Write something.</p>
+    </section>
+
+    <section class="notepad">
+        <input type="text" id="title" placeholder="Give your note a title...">
+
+        <textarea id="text" placeholder="Dear diary, today I..."></textarea>
+
+        <div class="note-controls">
+            <select id="colorPick">
+                <option value="cream">Antique Cream</option>
+                <option value="pink">Blush Pink</option>
+                <option value="rose">Dusty Rose</option>
+                <option value="cocoa">Cocoa</option>
+            </select>
+
+            <span id="count">0 characters</span>
+        </div>
+
+        <div class="button-row">
+            <button class="btn" id="saveBtn">Save Note ♡</button>
+            <button class="btn secondary" id="clearBtn">Clear</button>
+        </div>
+
+        <p id="msg" class="message"></p>
+    </section>
+
+    <section class="saved-section">
+        <h2>Saved Memories</h2>
+        <div id="notes" class="saved-grid"></div>
+        <p id="empty">No notes yet. Your first little memory belongs here. ♡</p>
+    </section>
+</main>
+
+<footer>
+    <p>WriteWipe © 2026 · Made with care ♡</p>
+</footer>
+
+</body>
+</html>
